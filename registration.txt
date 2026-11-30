@@ -1,0 +1,2 @@
+Student Name | Register Number | Event Name | Registration Date
+Ananya | AM22CS001 | Tech Fest 2026 | Nov 30 2026
